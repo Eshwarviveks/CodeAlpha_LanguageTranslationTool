@@ -18,5 +18,5 @@ It is a simple **Language Translation Tool** built using **Streamlit**, **Deep T
 ## 📦 Installation
 1. Clone the repository:
    ```bash
-   git clone 
+   git clone 'https://github.com/Eshwarviveks/CodeAlpha_LanguageTranslationTool'
    cd CodeAlpha_LanguageTranslationTool
